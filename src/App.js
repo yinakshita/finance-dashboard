@@ -69,9 +69,9 @@ export default function App() {
           element={<Reports entries={entries} />}
         />
 
-<Route path="/goals" element={<Goals />} />
+        <Route path="/goals" element={<Goals />} />
 
-<Route path="/budget" element={<BudgetPlanner />} />
+        <Route path="/budget" element={<BudgetPlanner />} />
 
 
 
